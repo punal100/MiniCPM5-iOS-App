@@ -1,0 +1,9 @@
+Frameworks/llama.xcframework/
+*.xcodeproj/
+build/
+DerivedData/
+*.gguf
+*.loopbin
+*.f16ovl
+*.ipa
+.DS_Store
